@@ -4,5 +4,18 @@
   "createdAt": "2026-12-22T16:25:41.497Z",
   "filename": "4ddf63e0-9ddc-4505-9372-9deae6b0f722.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "d58b2a73-7db8-44d2-a354-2113dfbbc963",
+      "role": "user",
+      "content": "怎么登我的Google账号",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T16:27:14.829Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
