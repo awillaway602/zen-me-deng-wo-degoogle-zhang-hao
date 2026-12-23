@@ -40,6 +40,18 @@
       "created_at": "2026-12-23T00:15:48.095Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "917683f3-3dd8-4b87-a5b1-22523e9c3766",
+      "role": "agent",
+      "content": "It looks like you sent `55`, and the workspace is currently empty. What would you like me to build or help you with?",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "8b023047-cd02-4e14-9c9d-735c9ef68ae4",
+      "created_at": "2026-12-23T00:15:57.069Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
